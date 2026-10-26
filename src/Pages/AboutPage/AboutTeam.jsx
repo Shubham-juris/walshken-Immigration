@@ -626,10 +626,10 @@ import team6 from "../../assets/hero/team6.png";
 import team7 from "../../assets/hero/team7.png";
 import team8 from "../../assets/hero/team8.png";
 import team9 from "../../assets/hero/team9.png";
-import team10 from "../../assets/hero/team10.jpeg";
-import team11 from "../../assets/hero/team11.jpeg";
-import team12 from "../../assets/hero/team12.jpeg";
-import team13 from "../../assets/hero/team13.jpeg";
+// import team10 from "../../assets/hero/team10.jpeg";
+// import team11 from "../../assets/hero/team11.jpeg";
+// import team12 from "../../assets/hero/team12.jpeg";
+// import team13 from "../../assets/hero/team13.jpeg";
 
 const team = [
   {
@@ -694,30 +694,30 @@ const team = [
     desc: "Anureet Kaur coordinates both administrative and accounting tasks to support day-to-day operations. She manages financial records, administrative processes, and general office coordination with high efficiency and client care.",
     img: team9,
   },
-  {
-    name: "Munaziya Imran",
-    role: "Paralegal",
-    desc: "Munaziya Imran provides dedicated paralegal support across immigration case preparation, legal documentation review, and file organization. Her meticulous approach to regulatory compliance and structured documentation helps ensure client applications are thoroughly prepared and managed efficiently.",
-    img: team10,
-  },
-  {
-    name: "Aziz Fatima",
-    role: "RCIC BC",
-    desc: "Aziz Fatima is a Regulated Canadian Immigration Consultant (RCIC) representing clients in British Columbia and beyond. She offers strategic counsel across temporary and permanent residency pathways, Provincial Nominee Programs (PNP), and complex immigration files, guiding clients with regulatory precision and personalized care.",
-    img: team11,
-  },
-  {
-    name: "Ruth Andrea Peters",
-    role: "RCIC ONTARIO",
-    desc: "Ruth Andrea Peters is a Regulated Canadian Immigration Consultant (RCIC) serving Ontario and international clients across diverse immigration streams. With a strong focus on policy compliance, strategic pathway planning, and ethical practice, she supports individuals, families, and employers through every stage of the immigration process.",
-    img: team12,
-  },
-  {
-    name: "Yue Nie",
-    role: "RCIC Calgary",
-    desc: "Yue Nie is a Regulated Canadian Immigration Consultant (RCIC) serving clients in Calgary, Alberta, and internationally. With expertise in Alberta Advantage Immigration Program (AAIP) pathways, Express Entry, and temporary resident visas, Yue delivers strategic, compliant, and client-focused immigration solutions.",
-    img: team13,
-  },
+  // {
+  //   name: "Munaziya Imran",
+  //   role: "Paralegal",
+  //   desc: "Munaziya Imran provides dedicated paralegal support across immigration case preparation, legal documentation review, and file organization. Her meticulous approach to regulatory compliance and structured documentation helps ensure client applications are thoroughly prepared and managed efficiently.",
+  //   img: team10,
+  // },
+  // {
+  //   name: "Aziz Fatima",
+  //   role: "RCIC BC",
+  //   desc: "Aziz Fatima is a Regulated Canadian Immigration Consultant (RCIC) representing clients in British Columbia and beyond. She offers strategic counsel across temporary and permanent residency pathways, Provincial Nominee Programs (PNP), and complex immigration files, guiding clients with regulatory precision and personalized care.",
+  //   img: team11,
+  // },
+  // {
+  //   name: "Ruth Andrea Peters",
+  //   role: "RCIC ONTARIO",
+  //   desc: "Ruth Andrea Peters is a Regulated Canadian Immigration Consultant (RCIC) serving Ontario and international clients across diverse immigration streams. With a strong focus on policy compliance, strategic pathway planning, and ethical practice, she supports individuals, families, and employers through every stage of the immigration process.",
+  //   img: team12,
+  // },
+  // {
+  //   name: "Yue Nie",
+  //   role: "RCIC Calgary",
+  //   desc: "Yue Nie is a Regulated Canadian Immigration Consultant (RCIC) serving clients in Calgary, Alberta, and internationally. With expertise in Alberta Advantage Immigration Program (AAIP) pathways, Express Entry, and temporary resident visas, Yue delivers strategic, compliant, and client-focused immigration solutions.",
+  //   img: team13,
+  // },
 ];
 
 const AboutTeam = () => {
