@@ -346,7 +346,7 @@ export const PAGE_COPY = {
       {
         question: "Q8. Where is your Mississauga office located?",
         answer:
-          "Our Mississauga office is located at 30 Topflight Drive, Suite 101, Mississauga, Ontario L5S 0A8. Appointments must be scheduled in advance.",
+          "Our Mississauga office is located at 1065 Canadian Place, Mississauga. Appointments must be scheduled in advance.",
       },
       {
         question: "Q9. How do I book an appointment?",
