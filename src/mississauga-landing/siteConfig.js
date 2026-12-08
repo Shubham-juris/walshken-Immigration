@@ -12,8 +12,8 @@ export const SITE_CONFIG = {
   irccWebsiteUrl:
     "https://www.canada.ca/en/immigration-refugees-citizenship.html",
   contactEmail: "info@walshkenimmigration.com",
-  consultationPrice: "$50",
-  consultationPriceCad: "$50 CAD",
+  consultationPrice: "NA",
+  consultationPriceCad: "$NA CAD",
   rcicDetails: {
     fullLegalName:
       import.meta.env?.VITE_RCIC_NAME || "Our Consultant",
