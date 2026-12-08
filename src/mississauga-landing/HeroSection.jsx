@@ -74,7 +74,7 @@ export default function HeroSection({
               {feeVariant === "B" ? (
                 <div className="inline-flex w-fit items-center gap-3 rounded-xl border-2 border-black bg-[#FEE6BA] px-5 py-3 shadow-xs">
                   <span className="font-heading text-2xl font-extrabold text-black">
-                    $50 CAD
+                    $NA CAD
                   </span>
                   <span className="h-5 w-px bg-black/20" aria-hidden="true" />
                   <span className="text-sm font-bold text-black uppercase tracking-wide">
