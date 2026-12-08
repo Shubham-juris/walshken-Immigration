@@ -186,7 +186,7 @@ export default function HeroSection({
                         Initial Consultation Fee
                       </span>
                       <p className="mt-0.5 font-heading text-3xl font-extrabold text-black sm:text-4xl">
-                        $50 <span className="text-lg font-bold">CAD</span>
+                        $NA <span className="text-lg font-bold">CAD</span>
                       </p>
                     </div>
                     <span className="rounded-full bg-[#FEE6BA] px-3 py-1 text-xs font-bold text-black">
