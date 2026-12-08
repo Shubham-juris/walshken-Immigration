@@ -288,7 +288,7 @@ const ContactForm = () => {
             {/* ADDRESS 2 */}
             <li className="flex items-center gap-3 text-gray-200 font-medium text-lg">
               <MapPin className="w-6 h-6 text-red-500" />
-              Unit-304, 3016 5 Ave NE Calgary, AB T2A 6K4
+              421 7 Ave SW, Calgary, AB T2P 4K9
             </li>
         
           </ul>
