@@ -114,7 +114,7 @@ const Footer = () => {
               12885 80 Ave Unit 201, Surrey, BC V3W 0K8
             </p>
             <p className="text-white font-medium">
-              Unit-304, 3016 5 Ave NE Calgary, AB T2A 6K4
+              421 7 Ave SW, Calgary, AB T2P 4K9
             </p>
           </div>
         </div>
