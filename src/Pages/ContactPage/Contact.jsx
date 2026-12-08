@@ -2168,7 +2168,7 @@ const Contact = () => {
                 <div>
                   <p className="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Calgary Office</p>
                   <p className="text-white font-semibold text-xs leading-relaxed">
-                    Unit-304, 3016 5 Ave NE, Calgary, AB T2A 6K4
+                    421 7 Ave SW, Calgary, AB T2P 4K9
                   </p>
                 </div>
               </div>
@@ -2417,8 +2417,8 @@ const Contact = () => {
               <span className="text-[10px] font-bold text-red-500 uppercase tracking-widest block mb-1">Calgary Office</span>
               <h4 className="text-base font-bold text-white mb-2">Calgary, Alberta</h4>
               <p className="text-xs text-gray-400 leading-relaxed">
-                Unit-304, 3016 5 Ave NE <br />
-                Calgary, AB T2A 6K4
+                421 7 Ave SW, Calgary<br />
+                 , AB T2P 4K9
               </p>
             </div>
           </div>
