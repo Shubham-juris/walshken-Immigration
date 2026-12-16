@@ -2393,14 +2393,14 @@ const Contact = () => {
           {/* Map Embed (Surrey Office) */}
           <div className="lg:col-span-8 rounded-2xl overflow-hidden border border-gray-800 h-[380px] bg-gray-900">
             <iframe
-              title="Walshken Surrey Office"
-              src="https://maps.google.com/maps?q=12885%2080%20Ave%20Unit%20201,%20Surrey,%20BC%20V3W%200K8&t=&z=14&ie=UTF8&iwloc=&output=embed"
-              width="100%"
-              height="100%"
-              style={{ border: 0, filter: "grayscale(100%) invert(90%) contrast(85%)" }}
-              allowFullScreen=""
-              loading="lazy"
-            ></iframe>
+  title="Walshken Calgary Office"
+  src="https://maps.google.com/maps?q=421%207%20Ave%20SW,%20Calgary,%20AB%20T2P%204K9&t=&z=14&ie=UTF8&iwloc=&output=embed"
+  width="100%"
+  height="100%"
+  style={{ border: 0, filter: "grayscale(100%) invert(90%) contrast(85%)" }}
+  allowFullScreen=""
+  loading="lazy"
+></iframe>
           </div>
 
           {/* Location Cards */}
