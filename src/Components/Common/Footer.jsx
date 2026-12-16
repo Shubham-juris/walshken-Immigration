@@ -121,16 +121,6 @@ const Footer = () => {
 <div>
   <p className="text-gray-400 text-sm mb-3">Office Locations</p>
 
-  {/* Surrey Office */}
-  <div className="mb-4">
-    <p className="text-gray-500 text-xs font-semibold uppercase tracking-wider mb-1">
-      Surrey Office
-    </p>
-    <p className="text-white font-medium">
-      12885 80 Ave Unit 201, Surrey, BC V3W 0K8
-    </p>
-  </div>
-
   {/* Headquarters */}
   <div className="border border-gray-700 bg-gray-900 rounded-lg p-3">
     <div className="flex items-center gap-2 mb-2">
@@ -142,6 +132,15 @@ const Footer = () => {
 
     <p className="text-white font-semibold leading-relaxed">
       1065 Canadian Pl #306, Mississauga, ON L4W 0C2, Canada
+    </p>
+  </div>
+  {/* Surrey Office */}
+  <div className="mb-4">
+    <p className="text-gray-500 text-xs font-semibold uppercase tracking-wider mb-1">
+      Calgary Office
+    </p>
+    <p className="text-white font-medium">
+      421 7 Ave SW, Calgary, AB T2P 4K9
     </p>
   </div>
 </div>
