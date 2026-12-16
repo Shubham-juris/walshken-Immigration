@@ -2414,11 +2414,11 @@ const Contact = () => {
             </div>
 
             <div className="p-6 bg-gray-950 rounded-xl border border-gray-800">
-              <span className="text-[10px] font-bold text-red-500 uppercase tracking-widest block mb-1">Calgary Office</span>
-              <h4 className="text-base font-bold text-white mb-2">Calgary, Alberta</h4>
+              <span className="text-[10px] font-bold text-red-500 uppercase tracking-widest block mb-1">Mississauga Head Quarter Office</span>
+              <h4 className="text-base font-bold text-white mb-2">Mississauga, ON</h4>
               <p className="text-xs text-gray-400 leading-relaxed">
-                421 7 Ave SW, Calgary<br />
-                 , AB T2P 4K9
+                1065 Canadian Pl #306, <br />
+                Mississauga, ON L4W 0C2, Canada
               </p>
             </div>
           </div>
