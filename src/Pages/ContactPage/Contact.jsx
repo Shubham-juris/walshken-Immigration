@@ -2166,9 +2166,9 @@ const Contact = () => {
                   <FaMapMarkerAlt className="text-sm" />
                 </div>
                 <div>
-                  <p className="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Calgary Office</p>
+                  <p className="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Mississauga Head Quarter Office</p>
                   <p className="text-white font-semibold text-xs leading-relaxed">
-                    421 7 Ave SW, Calgary, AB T2P 4K9
+                    1065 Canadian Pl #306, Mississauga, ON L4W 0C2, Canada
                   </p>
                 </div>
               </div>
